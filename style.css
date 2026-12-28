@@ -1045,3 +1045,12 @@ input:checked + .slider:before {
 
   .project-nav { margin-top: 16px; }
 }
+
+
+/* Proof strip (added Dec 2026 polish) */
+.proof-strip { border-top: 1px solid rgba(0,0,0,0.12); border-bottom: 1px solid rgba(0,0,0,0.12); padding: 28px 0; }
+.proof-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.proof-grid div { display: flex; flex-direction: column; gap: 4px; }
+.proof-grid strong { font-family: 'Cormorant Garamond', serif; font-size: 2.2em; font-weight: 500; line-height: 1; }
+.proof-grid span { font-size: 0.85em; letter-spacing: 0.04em; text-transform: uppercase; opacity: 0.75; }
+@media (max-width: 768px) { .proof-grid { grid-template-columns: repeat(2, 1fr); } }
