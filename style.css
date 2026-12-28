@@ -1086,3 +1086,9 @@ footer p, footer span { font-size: 0.85em; color: #444; }
   .hero-bio { max-width: 100%; }
   .about-text, .resume-body { max-width: 100%; }
 }
+
+
+/* Hero portrait (Dec 2026) */
+.hero-image { width: 440px; }
+.hero-image img { aspect-ratio: 3 / 4; object-fit: cover; background: none; filter: none; }
+@media (max-width: 768px) { .hero-image { width: 100%; } }
