@@ -57,6 +57,11 @@ if (projectsTrack) {
       : 'none';
     projectsTrack.style.transform = 'translateX(-' + (index * getSlotWidth()) + 'px)';
     currentIndex = index;
+    var counter = document.getElementById('projectCounter');
+    if (counter) {
+      var shown = ((index - 1) % TOTAL + TOTAL) % TOTAL + 1;
+      counter.textContent = shown + ' / ' + TOTAL;
+    }
   }
 
   function init() {
