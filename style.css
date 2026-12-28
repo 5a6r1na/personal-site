@@ -1054,3 +1054,35 @@ input:checked + .slider:before {
 .proof-grid strong { font-family: 'Cormorant Garamond', serif; font-size: 2.2em; font-weight: 500; line-height: 1; }
 .proof-grid span { font-size: 0.85em; letter-spacing: 0.04em; text-transform: uppercase; opacity: 0.75; }
 @media (max-width: 768px) { .proof-grid { grid-template-columns: repeat(2, 1fr); } }
+
+
+/* Readability pass (Dec 2026) */
+.hero-label { font-size: 0.78em; }
+.hero-bio { font-size: 1.05em; color: #333; max-width: 460px; }
+.hero-current { font-size: 0.98em; color: var(--black); font-weight: 500; line-height: 1.5; }
+.hero-link { font-size: 0.88em; }
+.nav-logo, .nav-links a { font-size: 0.8em; }
+.section-label { font-size: 0.78em; }
+.proof-grid span { font-size: 0.82em; color: #333; opacity: 1; }
+.about-text { max-width: 68ch; }
+.about-text p { font-size: 1em; color: #333; }
+.card p { font-size: 0.95em; color: #333; }
+.project-tag, .skill-tag { font-size: 0.7em; padding: 5px 10px; }
+.card-link { font-size: 0.85em; }
+.carousel-controls { align-items: center; }
+.carousel-btn { width: 44px; height: 44px; }
+.carousel-counter { font-size: 0.85em; font-weight: 500; letter-spacing: 0.08em; min-width: 44px; text-align: center; }
+.skill-group-label { font-size: 0.75em; }
+.skill-list { font-size: 0.98em; }
+.resume-body { max-width: 72ch; }
+.resume-item-label { font-size: 0.75em; }
+.resume-item p { font-size: 0.95em; color: #333; line-height: 1.8; }
+.contact-details p, .contact-details a { font-size: 0.92em; }
+.form-group label { font-size: 0.75em; }
+.form-group input, .form-group textarea { font-size: 0.95em; }
+.form-group input::placeholder, .form-group textarea::placeholder { color: #666; opacity: 1; }
+footer p, footer span { font-size: 0.85em; color: #444; }
+@media (max-width: 768px) {
+  .hero-bio { max-width: 100%; }
+  .about-text, .resume-body { max-width: 100%; }
+}
